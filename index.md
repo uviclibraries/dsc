@@ -247,17 +247,17 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 
 ## <a id="archived"></a>Archived Workshops
 The following workshops are not being regularly scheduled, and may require updating to reflect updated software interfaces. That said, we are making them available as they may contain helpful information for some people.
-- [3D Design with Autodesk Fusion](https://lib.uvic.ca/fusion360){:target="_blank"} - Intermediate (Needs UPDATING)
-- [Audio Recording for Language Revitalization Games](https://lib.uvic.ca/audio-rev){:target="_blank"} (Updated 2026-09-01)
+- [3D Design with Autodesk Fusion](https://lib.uvic.ca/fusion360){:target="_blank"} - Intermediate (needs UPDATING)
+- [Audio Recording for Language Revitalization Games](https://lib.uvic.ca/audio-rev){:target="_blank"} (updated 2026-09-01)
 - [DataFrames in Pandas](https://uviclibraries.github.io/data-frames/){:target="_blank"} (Python)
-- [Data Visualization with Tableau](https://lib.uvic.ca/tab){:target="_blank"} - Intermediate (Updated 2025-02-16)
+- [Data Visualization with Tableau](https://lib.uvic.ca/tab){:target="_blank"} - Intermediate (updated 2025-02-16)
 - [Data Wrangling or Cleaning with OpenRefine](https://lib.uvic.ca/or){:target="_blank"}
-- [Electronics with Raspberry Pi](https://lib.uvic.ca/raspi){:target="_blank"} (Needs UPDATING)
+- [Electronics with Raspberry Pi](https://lib.uvic.ca/raspi){:target="_blank"} (needs UPDATING)
 - [Interactive & Multimedia Website Content with H5P](https://lib.uvic.ca/h5p){:target="_blank"}
 - [Image Editing with Adobe Photoshop](https://uviclibraries.github.io/photoshop/){:target="_blank"}
 - [Image Editing with GIMP](https://lib.uvic.ca/gimp){:target="_blank"} (an open source Adobe Photoshop alternative)
 - [Laser Cutting Ocean Floor Contour Maps](https://lib.uvic.ca/laser-maps){:target="_blank"}
 - [Scientific Documents with Latex](https://lib.uvic.ca/lt){:target="_blank"}
 - [Survey Creation with SurveyMonkey](https://lib.uvic.ca/survey){:target="_blank"}
-- [Version Control with Github](https://lib.uvic.ca/github){:target="_blank"} (Needs UPDATING)
+- [Version Control with Github](https://lib.uvic.ca/github){:target="_blank"} (needs UPDATING)
 - [Website User Interface Design with Figma](https://lib.uvic.ca/figma){:target="_blank"}
