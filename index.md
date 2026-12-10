@@ -179,15 +179,15 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 })();
 </script>
 
-> ## Jump to a Workshop Category:
-> - [Data Analysis, Visualization, Mapping & GIS](#data)
-> - [Design & Media Production](#design)
-> - [AI Workshop Pathway](#ai)
-> - [Fabrication & Electronics](#fabrication)
-> - [Research & Data Literacy Skills](#research)
-> - [Archived Workshops](#archived)
+> ## Jump to a workshop category:
+> - [Data analysis, visualization, mapping & GIS](#data)
+> - [Design & media production](#design)
+> - [AI workshop pathway](#ai)
+> - [Fabrication and electronics](#fabrication)
+> - [Research and data literacy skills](#research)
+> - [Archived workshops](#archived)
 
-## <a id="data"></a>Data Analysis, Visualization, Mapping & GIS
+## <a id="data"></a>Data analysis, visualization, mapping & GIS
 - [Data analysis with Excel](https://lib.uvic.ca/xls){:target="_blank"}
 - [RStudio summary statistics introduction](https://lib.uvic.ca/rstud){:target="_blank"} 
 - [RStudio data manipulation & visualization introduction](https://lib.uvic.ca/rvis){:target="_blank"} 
@@ -204,7 +204,7 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 - [Qualitative coding with Taguette](https://lib.uvic.ca/tag){:target="_blank"}
 - [Tidy data](https://lib.uvic.ca/tidy){:target="_blank"}
 
-## <a id="design"></a>Design & Media Production
+## <a id="design"></a>Design & media production
 - [3D scanning with your phone & KIRI Engine](https://lib.uvic.ca/kiri){:target="_blank"}
 - [Academic posters with Canva](https://lib.uvic.ca/apc){:target="_blank"}
 - [Build a basic AI-free website from scratch: an introduction to HTML and CSS](https://lib.uvic.ca/html){:target="_blank"}
@@ -220,7 +220,7 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 - [Video editing with iMovie or Windows Clipchamp](https://lib.uvic.ca/vid){:target="_blank"} (Win, Mac)
 - [Zine making](https://lib.uvic.ca/zines){:target="_blank"}
 
-## <a id="ai"></a>AI Workshops ([link to AI Pathway](https://lib.uvic.ca/genai-pathway){:target="_blank"})
+## <a id="ai"></a>AI workshops ([link to AI pathway](https://lib.uvic.ca/genai-pathway){:target="_blank"})
 - [GenAI: introduction & prompt design](https://lib.uvic.ca/gen-ai){:target="_blank"} (_Introduction_)
 - [AI: tools for literature reviews](https://lib.uvic.ca/ai-lit-search){:target="_blank"} (_Introduction_)
 - [Is your smart phone listening to you? How to stop Big Tech from tracking you online](https://lib.uvic.ca/priv-sec){:target="_blank"} (_Introduction_)
@@ -230,7 +230,7 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 - [GenAI: research tools](https://lib.uvic.ca/genai-research-adv){:target="_blank"} (_Advanced_)
 - Create local apps for research using GenAI vibe coding techniques (_Advanced_) - COMING SPRING 2027
 
-## <a id="fabrication"></a>Fabrication & Electronics
+## <a id="fabrication"></a>Fabrication and electronics
 - [3D design & print](https://lib.uvic.ca/3d){:target="_blank"} - Introduction
 - [Design for laser cutting](https://lib.uvic.ca/lasdes){:target="_blank"}
 - [Electronics with Arduino](https://lib.uvic.ca/ard){:target="_blank"}
@@ -240,12 +240,12 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 - [Modelling in Blender](https://lib.uvic.ca/blender){:target="_blank"}
 - [Resurrect your laptop with Linux](https://lib.uvic.ca/linux){:target="_blank"}
 
-## <a id="research"></a>Research & Data Literacy Skills
+## <a id="research"></a>Research and data literacy skills
 - [Creating & teaching active learning workshops](https://lib.uvic.ca/alw){:target="_blank"}
 - [Data management planning](https://lib.uvic.ca/dmp){:target="_blank"}
 - Knowledge mobilization skills (can be requested as in-class workshop) 
 
-## <a id="archived"></a>Archived Workshops
+## <a id="archived"></a>Archived workshops
 The following workshops are not being regularly scheduled, and may require updating to reflect updated software interfaces. That said, we are making them available as they may contain helpful information for some people.
 - [3D design with Autodesk Fusion](https://lib.uvic.ca/fusion360){:target="_blank"} - Intermediate (needs UPDATING)
 - [Audio recording for language revitalization games](https://lib.uvic.ca/audio-rev){:target="_blank"} (updated 2026-09-01)
