@@ -1,6 +1,6 @@
 ---
 layout: default
-title: DSC Workshop Lesson Plans 
+title: DSC workshop lesson plans 
 nav_order: 1
 ---
 
@@ -188,76 +188,76 @@ blockquote.dsc-is-filtering #dsc-workshop-filter-widget { float: none !important
 > - [Archived Workshops](#archived)
 
 ## <a id="data"></a>Data Analysis, Visualization, Mapping & GIS
-- [Data Analysis with Excel](https://lib.uvic.ca/xls){:target="_blank"}
-- [RStudio Summary Statistics Introduction](https://lib.uvic.ca/rstud){:target="_blank"} 
-- [RStudio Data Manipulation & Visualization Introduction](https://lib.uvic.ca/rvis){:target="_blank"} 
-- [RStudio Data Analysis Intermediate](https://lib.uvic.ca/rintr){:target="_blank"}
-- [Data Visualization & Narrative Maps](https://lib.uvic.ca/dvis){:target="_blank"} - Introduction
-- [Intro to QGIS Map Print Layout](https://uviclibraries.github.io/qgis-printlayout){:target="_blank"} 
-- [Intro to QGIS with Raster Data](https://uviclibraries.github.io/qgis-raster){:target="_blank"}
-- [Intro to QGIS with Vector Data](https://uviclibraries.github.io/qgis-vector){:target="_blank"}
-- [Edit Vector Data with QGIS](https://uviclibraries.github.io/qgis-editvector){:target="_blank"}
+- [Data analysis with Excel](https://lib.uvic.ca/xls){:target="_blank"}
+- [RStudio summary statistics introduction](https://lib.uvic.ca/rstud){:target="_blank"} 
+- [RStudio data manipulation & visualization introduction](https://lib.uvic.ca/rvis){:target="_blank"} 
+- [RStudio data analysis intermediate](https://lib.uvic.ca/rintr){:target="_blank"}
+- [Data visualization & narrative maps](https://lib.uvic.ca/dvis){:target="_blank"} - Introduction
+- [Intro to QGIS map print layout](https://uviclibraries.github.io/qgis-printlayout){:target="_blank"} 
+- [Intro to QGIS with raster data](https://uviclibraries.github.io/qgis-raster){:target="_blank"}
+- [Intro to QGIS with vector data](https://uviclibraries.github.io/qgis-vector){:target="_blank"}
+- [Edit vector data with QGIS](https://uviclibraries.github.io/qgis-editvector){:target="_blank"}
 - [Infographics with Canva](https://lib.uvic.ca/ig){:target="_blank"}
-- [Qualitative Data Analysis & Coding with NVIVO](https://lib.uvic.ca/nvivo){:target="_blank"}
-- [Qualitative Data Analysis & Coding with NVIVO](https://lib.uvic.ca/nvadv){:target="_blank"} - Advanced
-- [Qualitative Data Analysis & Coding with QualCoder](https://uviclibraries.github.io/qualcoder/){:target="_blank"}
-- [Qualitative Coding with Taguette](https://lib.uvic.ca/tag){:target="_blank"}
-- [Tidy Data](https://lib.uvic.ca/tidy){:target="_blank"}
+- [Qualitative data analysis & coding with NVivo](https://lib.uvic.ca/nvivo){:target="_blank"}
+- [Qualitative data analysis & coding with NVivo](https://lib.uvic.ca/nvadv){:target="_blank"} - Advanced
+- [Qualitative data analysis & coding with QualCoder](https://uviclibraries.github.io/qualcoder/){:target="_blank"}
+- [Qualitative coding with Taguette](https://lib.uvic.ca/tag){:target="_blank"}
+- [Tidy data](https://lib.uvic.ca/tidy){:target="_blank"}
 
 ## <a id="design"></a>Design & Media Production
-- [3D Scanning with Your Phone & KIRI Engine](https://lib.uvic.ca/kiri){:target="_blank"}
-- [Academic Posters with Canva](https://lib.uvic.ca/apc){:target="_blank"}
-- [Build a basic AI-free Website From Scratch: An Introduction to HTML and CSS](https://lib.uvic.ca/html){:target="_blank"}
-- [Creating 360 Tours & Narrative Maps](https://lib.uvic.ca/vr360){:target="_blank"}
-- [Design & Layout with Canva](https://lib.uvic.ca/dl){:target="_blank"} - Introduction
-- [Death by PowerPoint](https://lib.uvic.ca/ppt-death){:target="_blank"} (Creating Pursuasive & Engaging Presentations)
-- [Image Editing with Photopea](https://uviclibraries.github.io/image-editing-photopea/){:target="_blank"} (a free Adobe Photoshop alternative)
-- [Choose Your Own Adventure Stories, Games & Guided Interviews with Twine](https://lib.uvic.ca/tw){:target="_blank"}
-- [Personal Websites with WordPress](https://lib.uvic.ca/wp){:target="_blank"}
-- [Photography with your Smartphone](https://lib.uvic.ca/spp){:target="_blank"}
-- [Introduction to Podcasting with Audacity](https://lib.uvic.ca/pod){:target="_blank"}
-- [Sketchnoting: Doodle Your Way to Better Grades](https://lib.uvic.ca/skn){:target="_blank"}
-- [Video Editing with iMovie or Windows ClipChamp](https://lib.uvic.ca/vid){:target="_blank"} (Win, Mac)
-- [Zine Making](https://lib.uvic.ca/zines){:target="_blank"}
+- [3D scanning with your phone & KIRI Engine](https://lib.uvic.ca/kiri){:target="_blank"}
+- [Academic posters with Canva](https://lib.uvic.ca/apc){:target="_blank"}
+- [Build a basic AI-free website from scratch: an introduction to HTML and CSS](https://lib.uvic.ca/html){:target="_blank"}
+- [Creating 360 tours & narrative maps](https://lib.uvic.ca/vr360){:target="_blank"}
+- [Design & layout with Canva](https://lib.uvic.ca/dl){:target="_blank"} - Introduction
+- [Death by PowerPoint](https://lib.uvic.ca/ppt-death){:target="_blank"} (Creating persuasive & engaging presentations)
+- [Image editing with Photopea](https://uviclibraries.github.io/image-editing-photopea/){:target="_blank"} (a free Adobe Photoshop alternative)
+- [Choose your own adventure stories, games & guided interviews with Twine](https://lib.uvic.ca/tw){:target="_blank"}
+- [Personal websites with WordPress](https://lib.uvic.ca/wp){:target="_blank"}
+- [Photography with your smartphone](https://lib.uvic.ca/spp){:target="_blank"}
+- [Introduction to podcasting with Audacity](https://lib.uvic.ca/pod){:target="_blank"}
+- [Sketchnoting: doodle your way to better grades](https://lib.uvic.ca/skn){:target="_blank"}
+- [Video editing with iMovie or Windows Clipchamp](https://lib.uvic.ca/vid){:target="_blank"} (Win, Mac)
+- [Zine making](https://lib.uvic.ca/zines){:target="_blank"}
 
 ## <a id="ai"></a>AI Workshops ([link to AI Pathway](https://lib.uvic.ca/genai-pathway){:target="_blank"})
-- [GenAI: Introduction & Prompt Design](https://lib.uvic.ca/gen-ai){:target="_blank"} (_Introduction_)
-- [AI: Tools for Literature Reviews](https://lib.uvic.ca/ai-lit-search){:target="_blank"} (_Introduction_)
-- [Is Your Smart Phone Listening to You? How to stop Big Tech from Tracking You Online](https://lib.uvic.ca/priv-sec){:target="_blank"} (_Introduction_)
-- [Transcription with Free AI Tools](https://lib.uvic.ca/transcription){:target="_blank"} (_Intermediate_)
-- [GenAI: Gemini Notebook a Personal Tool for Research & Productivity](https://lib.uvic.ca/genai-notebooklm){:target="_blank"} (_Intermediate_)
-- [From Ideas to Apps: Create Apps & Learning Games with Generative AI](https://lib.uvic.ca/vibe-code-intro){:target="_blank"} (_Intermediate_)
-- [GenAI: Research Tools](https://lib.uvic.ca/genai-research-adv){:target="_blank"} (_Advanced_)
-- Create Local Apps for Research Using GenAI Vibe Coding Techniques (_Advanced_) - COMING SPRING 2027
+- [GenAI: introduction & prompt design](https://lib.uvic.ca/gen-ai){:target="_blank"} (_Introduction_)
+- [AI: tools for literature reviews](https://lib.uvic.ca/ai-lit-search){:target="_blank"} (_Introduction_)
+- [Is your smart phone listening to you? How to stop Big Tech from tracking you online](https://lib.uvic.ca/priv-sec){:target="_blank"} (_Introduction_)
+- [Transcription with free AI tools](https://lib.uvic.ca/transcription){:target="_blank"} (_Intermediate_)
+- [GenAI: Gemini Notebook a personal tool for research & productivity](https://lib.uvic.ca/genai-notebooklm){:target="_blank"} (_Intermediate_)
+- [From ideas to apps: create apps & learning games with generative AI](https://lib.uvic.ca/vibe-code-intro){:target="_blank"} (_Intermediate_)
+- [GenAI: research tools](https://lib.uvic.ca/genai-research-adv){:target="_blank"} (_Advanced_)
+- Create local apps for research using GenAI vibe coding techniques (_Advanced_) - COMING SPRING 2027
 
 ## <a id="fabrication"></a>Fabrication & Electronics
-- [3D Design & Print](https://lib.uvic.ca/3d){:target="_blank"} - Introduction
-- [Design for Laser Cutting](https://lib.uvic.ca/lasdes){:target="_blank"}
+- [3D design & print](https://lib.uvic.ca/3d){:target="_blank"} - Introduction
+- [Design for laser cutting](https://lib.uvic.ca/lasdes){:target="_blank"}
 - [Electronics with Arduino](https://lib.uvic.ca/ard){:target="_blank"}
-- [Internet of Things with Arduino](https://lib.uvic.ca/iot){:target="_blank"}
-- [Digital Design for Laser Cutting Woodblock Prints](https://lib.uvic.ca/woodblock){:target="_blank"}
-- [Lasting Impressions: East Asian Seal Art Across Time and Media 2](https://lib.uvic.ca/seals){:target="_blank"}
+- [Internet of things with Arduino](https://lib.uvic.ca/iot){:target="_blank"}
+- [Digital design for laser cutting woodblock prints](https://lib.uvic.ca/woodblock){:target="_blank"}
+- [Lasting impressions: East Asian seal art across time and media 2](https://lib.uvic.ca/seals){:target="_blank"}
 - [Modelling in Blender](https://lib.uvic.ca/blender){:target="_blank"}
-- [Resurrect Your Laptop with Linux](https://lib.uvic.ca/linux){:target="_blank"}
+- [Resurrect your laptop with Linux](https://lib.uvic.ca/linux){:target="_blank"}
 
 ## <a id="research"></a>Research & Data Literacy Skills
-- [Creating & Teaching Active Learning Workshops](https://lib.uvic.ca/alw){:target="_blank"}
-- [Data Management Planning](https://lib.uvic.ca/dmp){:target="_blank"}
-- Knowledge Mobilization Skills (can be requested as in-class workshop) 
+- [Creating & teaching active learning workshops](https://lib.uvic.ca/alw){:target="_blank"}
+- [Data management planning](https://lib.uvic.ca/dmp){:target="_blank"}
+- Knowledge mobilization skills (can be requested as in-class workshop) 
 
 ## <a id="archived"></a>Archived Workshops
 The following workshops are not being regularly scheduled, and may require updating to reflect updated software interfaces. That said, we are making them available as they may contain helpful information for some people.
-- [3D Design with Autodesk Fusion](https://lib.uvic.ca/fusion360){:target="_blank"} - Intermediate (needs UPDATING)
-- [Audio Recording for Language Revitalization Games](https://lib.uvic.ca/audio-rev){:target="_blank"} (updated 2026-09-01)
+- [3D design with Autodesk Fusion](https://lib.uvic.ca/fusion360){:target="_blank"} - Intermediate (needs UPDATING)
+- [Audio recording for language revitalization games](https://lib.uvic.ca/audio-rev){:target="_blank"} (updated 2026-09-01)
 - [DataFrames in Pandas](https://uviclibraries.github.io/data-frames/){:target="_blank"} (Python)
-- [Data Visualization with Tableau](https://lib.uvic.ca/tab){:target="_blank"} - Intermediate (updated 2025-02-16)
-- [Data Wrangling or Cleaning with OpenRefine](https://lib.uvic.ca/or){:target="_blank"}
+- [Data visualization with Tableau](https://lib.uvic.ca/tab){:target="_blank"} - Intermediate (updated 2025-02-16)
+- [Data wrangling or cleaning with OpenRefine](https://lib.uvic.ca/or){:target="_blank"}
 - [Electronics with Raspberry Pi](https://lib.uvic.ca/raspi){:target="_blank"} (needs UPDATING)
-- [Interactive & Multimedia Website Content with H5P](https://lib.uvic.ca/h5p){:target="_blank"}
-- [Image Editing with Adobe Photoshop](https://uviclibraries.github.io/photoshop/){:target="_blank"}
-- [Image Editing with GIMP](https://lib.uvic.ca/gimp){:target="_blank"} (an open source Adobe Photoshop alternative)
-- [Laser Cutting Ocean Floor Contour Maps](https://lib.uvic.ca/laser-maps){:target="_blank"}
-- [Scientific Documents with Latex](https://lib.uvic.ca/lt){:target="_blank"}
-- [Survey Creation with SurveyMonkey](https://lib.uvic.ca/survey){:target="_blank"}
-- [Version Control with Github](https://lib.uvic.ca/github){:target="_blank"} (needs UPDATING)
-- [Website User Interface Design with Figma](https://lib.uvic.ca/figma){:target="_blank"}
+- [Interactive & multimedia website content with H5P](https://lib.uvic.ca/h5p){:target="_blank"}
+- [Image editing with Adobe Photoshop](https://uviclibraries.github.io/photoshop/){:target="_blank"}
+- [Image editing with GIMP](https://lib.uvic.ca/gimp){:target="_blank"} (an open source Adobe Photoshop alternative)
+- [Laser cutting ocean floor contour maps](https://lib.uvic.ca/laser-maps){:target="_blank"}
+- [Scientific documents with LaTeX](https://lib.uvic.ca/lt){:target="_blank"}
+- [Survey creation with SurveyMonkey](https://lib.uvic.ca/survey){:target="_blank"}
+- [Version control with GitHub](https://lib.uvic.ca/github){:target="_blank"} (needs UPDATING)
+- [Website user interface design with Figma](https://lib.uvic.ca/figma){:target="_blank"}
